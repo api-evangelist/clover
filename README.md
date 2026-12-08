@@ -99,10 +99,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Clover Agentic Access](https://apis.io/agentic-access/clover/clover-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (16)
 
 The data models the API reads and writes.
 
+- [Category](https://apis.io/schemas/clover/clover-category/)
+- [Charge](https://apis.io/schemas/clover/clover-charge/)
+- [Customer](https://apis.io/schemas/clover/clover-customer/)
+- [Employee](https://apis.io/schemas/clover/clover-employee/)
+- [Item](https://apis.io/schemas/clover/clover-item/)
+- [Order](https://apis.io/schemas/clover/clover-order/)
+- [Payment](https://apis.io/schemas/clover/clover-payment/)
+- [Refund](https://apis.io/schemas/clover/clover-refund/)
 - [Charge](https://apis.io/schemas/clover/ecommerce-api-charge/)
 - [Refund](https://apis.io/schemas/clover/ecommerce-api-refund/)
 - [Category](https://apis.io/schemas/clover/platform-rest-api-category/)
@@ -125,10 +133,11 @@ Data models expressed in JSON Structure.
 - [Platform Rest Api Order Structure](https://apis.io/json-structure/clover/platform-rest-api-order-structure/)
 - [Platform Rest Api Payment Structure](https://apis.io/json-structure/clover/platform-rest-api-payment-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Clover Context](https://apis.io/jsonld/clover/clover-context/)
 - [Clover Ecommerce Api Context](https://apis.io/jsonld/clover/clover-ecommerce-api-context/)
 - [Clover Platform Rest Api Context](https://apis.io/jsonld/clover/clover-platform-rest-api-context/)
 
@@ -167,11 +176,26 @@ Postman and Open Collection request collections.
 - [Clover Ecommerce CHARGES REFUNDS API](https://apis.io/collections/clover/open-clover-refunds-api/)
 - [Clover Ecommerce CHARGES TOKENS API](https://apis.io/collections/clover/open-clover-tokens-api/)
 
-#### Governance rules (2)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Clover Charges Api Phrasing Overlay](https://apis.io/overlays/clover/clover-charges-api-phrasing-overlay/)
+- [Clover Checkout Api Phrasing Overlay](https://apis.io/overlays/clover/clover-checkout-api-phrasing-overlay/)
+- [Clover Customers Api Phrasing Overlay](https://apis.io/overlays/clover/clover-customers-api-phrasing-overlay/)
+- [Clover Employees Api Phrasing Overlay](https://apis.io/overlays/clover/clover-employees-api-phrasing-overlay/)
+- [Clover Inventory Api Phrasing Overlay](https://apis.io/overlays/clover/clover-inventory-api-phrasing-overlay/)
+- [Clover Orders Api Phrasing Overlay](https://apis.io/overlays/clover/clover-orders-api-phrasing-overlay/)
+- [Clover Payments Api Phrasing Overlay](https://apis.io/overlays/clover/clover-payments-api-phrasing-overlay/)
+- [Clover Refunds Api Phrasing Overlay](https://apis.io/overlays/clover/clover-refunds-api-phrasing-overlay/)
+- [Clover Tokens Api Phrasing Overlay](https://apis.io/overlays/clover/clover-tokens-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Clover — jsonschema rules](https://apis.io/rules/clover/clover-jsonschema-spectral-rules/)
+- [Clover API Rules](https://apis.io/rules/clover/clover-rules/)
 - [Clover API Rules](https://apis.io/rules/clover/clover-spectral-rules/)
 
 #### Security (2)
@@ -215,25 +239,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.clover.com/pricing)
 - [Support](https://www.clover.com/help)
 - [Changelog](https://docs.clover.com/changelog)
-- [Blog](https://blog.clover.com/feed/)
+- [Blog](https://blog.clover.com/)
+- [Security](https://www.clover.com/security)
 - [Terms of service](https://www.clover.com/terms)
 - [Privacy policy](https://www.clover.com/privacy-policy)
 - [GitHub](https://github.com/clover)
+- [Status](https://status.clover.com/)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 21.8 |
+| Contract quality | 23.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 18.4 |
-| Developer ergonomics | 50.0 |
-| Access clarity | 36.8 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 61.9 |
+| Access clarity | 44.7 |
 
-**Agent readiness 33.6** — agent-ready
+**Agent readiness 30.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -246,7 +272,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -256,8 +282,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.3** — Payments
+**Regulatory alignment 25.9** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clover/](https://apis.io/providers/clover/).
 
